@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multimodal-doc-region-grounder"
+version = "0.1.0"
+description = "Maps PDF and slide bounding-box regions to structured text anchors and citation coordinates with token-budgeted crop prioritization"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+multimodal-doc-region-grounder = "multimodal_doc_region_grounder.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["multimodal_doc_region_grounder*"]
